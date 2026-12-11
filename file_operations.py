@@ -1,6 +1,9 @@
 #Jeffrey Almendarez
-#cmp
-
+#cmp131
+#week 11
+#LAB1
+# Assignment: Text File Operations
+#DATE 12/11/2026
 
 
 FILE_NAME = "my_file_text"
